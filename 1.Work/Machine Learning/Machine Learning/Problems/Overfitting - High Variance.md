@@ -9,7 +9,7 @@ một cách khác để biết mô hình có overfitting không là ta dựa tr�
 - tăng kích thước [[Training Set]] (thu thập thêm hoặc tăng cường dữ liệu)
 - khi tập huấn luyện quá ít mà [[Features]] quá nhiều thì [[Features Selection]] là giải pháp tốt 
 - Giảm quy mô mô hình 
--  thực hiện [[Regularization]] như [[Vanilla Drop Out]], [[Weight Decay]], ... 
+-  thực hiện [[Regularization]] như [[Drop Out]], [[Weight Decay]], ... 
 - thực hiện [[Normalization]] 
 
 ## Ứng Dụng 
