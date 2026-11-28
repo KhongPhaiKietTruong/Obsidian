@@ -3,3 +3,4 @@ torch.no_grad dùng để tắt đi chức năng theo dõi các phép toán đ�
 
 ## Ứng Dụng
 - dùng trong quá trình [[Inference]] 
+- khi dùng một model để trích xuất đặc trưng 
