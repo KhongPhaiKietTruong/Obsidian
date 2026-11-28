@@ -5,3 +5,4 @@ Channel Attention là cơ chế cho phép model xác định định xem channel
 - ta thực hiện trích xuất đặc trưng của ảnh ra được một [[Feature Tensor]] (B, C, H, W)
 - thực hiện [[GAP - Global Average Pooling]] lên feature tensor đó: (B, C, 1, 1) hay vector có C chiều
 - học các trọng số trên vector đó bằng một [[MLP (FFN)]] nhỏ 
+- sau đó nhân vector trọng số đó vào [[Feature Tensor]] ban đầu
