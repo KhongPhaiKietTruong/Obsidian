@@ -21,11 +21,11 @@ kí hiệu: $f^{[l]}$
 $$
 (f^{[l]}, f^{[l]}, n_{c}^{[l-1]})
 $$
-số **channels** của **filter** ở **lớp hiện tại** phải bằng với **số channels** của [[Output Tensor Z]] do lớp trước tạo ra (cũng chính là số [[Filter]] của lớp trước đó)
+số **channels** của **filter** ở **lớp hiện tại** phải bằng với **số channels** của [[Feature Tensor]] do lớp trước tạo ra (cũng chính là số [[Filter]] của lớp trước đó)
 
 ## Filter quyết định số channels của feature tensor
 
-mỗi một filter sẽ tạo ra một [[Feature Map]], mà [[Output Tensor Z]] của ta là ghép từ nhiều feature map, vậy tức là:
+mỗi một filter sẽ tạo ra một [[Feature Map]], mà [[Feature Tensor]] của ta là ghép từ nhiều feature map, vậy tức là:
 số lượng filter ở lớp **hiện tại** sẽ quyết định **số channel** của **output tensor** của **lớp hiện tại**  
 
 hiểu đơn giản là mỗi lần ta tính [[Convolution|tích chập]] lên ma trận gốc, nó sẽ cho ra **một** [[Feature Map]] có **số channel là 1**, vậy thì với **n filtler** thì ta có **n feature map** với **channel = 1** 

@@ -13,5 +13,5 @@ $$
 
 với:
 - $f^{(l)}$: dài/rộng của filter
-- $n_{c^{[l-1]}}$: input channels (số channel của [[Output Tensor Z]] của lớp trước tạo ra)
+- $n_{c^{[l-1]}}$: input channels (số channel của [[Feature Tensor]] của lớp trước tạo ra)
 - $n_{c^{[l]}}$: output channels  

@@ -17,5 +17,5 @@ có thể hiểu rằng, mỗi phần tử trong feature map chính là một [[
 hoặc dễ hiểu hơn, giả sử với filter phát hiện cạnh dọc cho ra giá trị tuyệt đối cao, nghĩa là cái filter đó detect được cạnh dọc trong vùng ảnh đó, ngược lại thì cho giá trị bé
 
 > [!note]
-> Nhiều feature map gộp lại sẽ tạo thành [[Output Tensor Z]] 
+> Nhiều feature map gộp lại sẽ tạo thành [[Feature Tensor]] 
 > 

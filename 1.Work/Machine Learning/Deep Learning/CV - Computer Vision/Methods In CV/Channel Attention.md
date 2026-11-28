@@ -1,1 +1,7 @@
-Channel Attention là cơ chế cho phép học các trọng số và gán cho mỗi [[Feature Map]] 
+## Định Nghĩa 
+Channel Attention là cơ chế cho phép model xác định định xem channel trong [[Feature Tensor]] nào mang hữu ích cho bài toán hiện tại thay vì phải nhìn vào tất cả channel
+
+## Cơ Chế Hoạt Động 
+- ta thực hiện trích xuất đặc trưng của ảnh ra được một [[Feature Tensor]] (B, C, H, W)
+- thực hiện [[GAP - Global Average Pooling]] lên feature tensor đó (B, C, 1, 1)
+- 
