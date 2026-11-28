@@ -6,3 +6,8 @@ self.classifier = nn.Sequential(
     nn.LazyLinear(output_shape)
 )
 ```
+
+
+> [!WARNING] 
+> in_features của nn.LazyLinear sẽ được suy luận ra ở lần đầu, sau đó nó biến thành [[nn.Linear]] bình thường 
+
