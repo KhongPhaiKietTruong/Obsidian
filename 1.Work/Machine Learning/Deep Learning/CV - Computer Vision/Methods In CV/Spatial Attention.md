@@ -24,7 +24,6 @@ class SpatialAttention(nn.Module):
         )
         self.sigmoid = nn.Sigmoid()
     def forward(self, x):
-        # x: (B, C, H, W)
         # Pool along channel dimension
         avg_out = torch.mean(x, dim=1, keepdim=True)
         max_out = torch.max(x, dim=1, keepdim=True)[0]
