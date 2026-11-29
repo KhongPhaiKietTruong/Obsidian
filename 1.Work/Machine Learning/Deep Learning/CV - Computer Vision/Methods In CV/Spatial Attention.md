@@ -6,10 +6,8 @@ Spatial Attention là cơ chế giúp mạng CNN tập trung vào những vùng 
 - thực hiện phép nối hai feature map đó lại: (B, 2, H, W)
 - thực hiện [[Same Convolution]] với kernel size 7x7 để học mối quan hệ ngữ nghĩa của ảnh: (B, 1, H, W)
 - sau đó đưa feature map đó qua lớp [[Sigmoid]] cho ra tensor trọng số: (B, 1, H, W)
-- nhân tensor trọng số đó cho feature map ban đầu 
-
+- nhân tensor trọng số đó cho feature map ban đầu ![[Pasted image 20261129141536.png|383]]
 ## Code 
-
 ```python
 class SpatialAttention(nn.Module):
     def __init__(self, kernel_size=7):
