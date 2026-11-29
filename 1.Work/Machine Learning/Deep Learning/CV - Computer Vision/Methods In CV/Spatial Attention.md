@@ -11,10 +11,6 @@ Spatial Attention là cơ chế giúp mạng CNN tập trung vào những vùng 
 ## Code 
 
 ```python
-import torch
-import torch.nn as nn
-
-
 class SpatialAttention(nn.Module):
     def __init__(self, kernel_size=7):
         super().__init__()
