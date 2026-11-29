@@ -1,3 +1,4 @@
+feature map: F
 ## Định Nghĩa 
 Visual token là một vector [[Feature Representation]] biểu diễn đặc trưng cho một vùng ảnh, là dạng biểu diễn đặc trưng thay cho feature map để các mô hình transformer-based có thể hiểu được (visual token cũng giống như [[Token]] nhưng thay vì biểu diễn text thì nó biểu diễn ảnh)
 
@@ -5,6 +6,7 @@ Visual token là một vector [[Feature Representation]] biểu diễn đặc tr
 ### Path-based Tokenization
 đây là cách làm của [[ViT]] 
 ### Feature Map-based Tokenization 
-
+Dùng một [[Feature Extractor]] để trích xuất đặc trưng từ ảnh, sau đó ta biến F đó thành các visual token bằng các bước sau:
+- 
 ## Ứng Dụng
 - dùng làm input cho các kiến trúc Transformer-based (như [[VLM]], [[ViT]], ...)
