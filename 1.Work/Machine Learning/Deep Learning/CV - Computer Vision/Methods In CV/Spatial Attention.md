@@ -18,9 +18,7 @@ import torch.nn as nn
 class SpatialAttention(nn.Module):
     def __init__(self, kernel_size=7):
         super().__init__()
-
         assert kernel_size in (3, 7)
-
         self.conv = nn.Conv2d(
             in_channels=2,
             out_channels=1,
@@ -28,32 +26,16 @@ class SpatialAttention(nn.Module):
             padding=kernel_size // 2,
             bias=False
         )
-
         self.sigmoid = nn.Sigmoid()
-
     def forward(self, x):
         # x: (B, C, H, W)
-
         # Pool along channel dimension
-        avg_out = torch.mean(
-            x, dim=1, keepdim=True
-        )
-
-        max_out = torch.max(
-            x, dim=1, keepdim=True
-        )[0]
-
+        avg_out = torch.mean(x, dim=1, keepdim=True)
+        max_out = torch.max(x, dim=1, keepdim=True)[0]
         # Concatenate
-        x = torch.cat(
-            [avg_out, max_out],
-            dim=1
-        )
-
+        x = torch.cat([avg_out, max_out],dim=1)
         # Generate spatial attention map
-        attention = self.sigmoid(
-            self.conv(x)
-        )
-
+        attention = self.sigmoid(self.conv(x))
         # Apply attention
         return x_input * attention
 
