@@ -9,3 +9,10 @@ CBAM là một module dùng để tăng chất lượng của [[Feature Map]] b�
 - đưa F1 vào [[Spatial Attention]] cho ra F2 có shape tương tự F
 ![[Pasted image 20261129145716.png|447]]
 ## Code 
+```
+
+```
+
+## Cách Sử Dụng
+CBAM có thể được sử dụng nhiều lần trong một kiến trúc CNN, có thể đặt sau mỗi feature extraction block của kiến trúc đó
+![[Pasted image 20261129150626.png]]
