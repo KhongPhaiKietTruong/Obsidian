@@ -1,2 +1,2 @@
 ## Định Nghĩa 
-CBAM là một module dùng để tăng chất lượng của [[Feature Map]] bằng cơ chế [[Attention]], module này áp dụng hai kĩ thuật [[Channel Attention]] và [[spa]]
+CBAM là một module dùng để tăng chất lượng của [[Feature Map]] bằng cơ chế [[Attention]], module này áp dụng hai kĩ thuật là [[Channel Attention]]  và [[spa]]
