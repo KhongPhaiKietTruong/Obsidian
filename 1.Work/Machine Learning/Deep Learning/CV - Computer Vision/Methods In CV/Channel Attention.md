@@ -7,7 +7,7 @@ Channel Attention là cơ chế cho phép model xác định định xem channel
 - đưa hai vector đó qua một [[MLP (FFN)]] nhỏ để học trọng số, sau đó cộng hai vector đó lại 
 - sau đó nhân vector trọng số đó vào [[Feature Tensor]] ban đầu
 với nhiều kiến trúc khác, cơ chế hoạt động có thể biến đổi khác nhau 
-
+![[Pasted image 20261129145808.png]]
 ## Code
 ```python
 import torch
