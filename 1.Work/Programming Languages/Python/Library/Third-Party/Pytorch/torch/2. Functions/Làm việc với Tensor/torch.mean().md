@@ -15,9 +15,12 @@ x = torch.tensor([[1.0, 2.0, 3.0],
 res = torch.mean(x) 
 print(res) # tensor(3.5)
 
-# dim=0 (tính dọc theo các hàng, gom các hàng lại):
+# dim=0 (tính theo các hàng, gom các phần tử của các hàng kháu nhau lại):
 mean_col = torch.mean(x, dim=0)
 print(mean_col)  # tensor([2.5, 3.5, 4.5]), Shape: (3,)
+
+mean_col = torch.mean(x, dim=0, keepdim=True)
+print(mean_col)  # tensor([2.5, 3.5, 4.5]), Shape: (3, 1)
 
 # dim=1 (tính ngang theo các cột, gom các cột lại):
 mean_row = torch.mean(x, dim=1)
