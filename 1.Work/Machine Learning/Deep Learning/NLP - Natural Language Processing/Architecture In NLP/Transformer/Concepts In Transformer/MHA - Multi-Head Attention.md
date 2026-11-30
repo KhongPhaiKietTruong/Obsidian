@@ -1,3 +1,5 @@
+## Định Nghĩa 
+MHA là một cơ chế attention được sử dụng trong mô [[Transformer Model]], 
 công thức
 $$
 \operatorname{Attention}(Q,K,V)=\operatorname{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
