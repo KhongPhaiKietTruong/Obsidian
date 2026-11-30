@@ -7,5 +7,5 @@ Bước 2: Trích xuất đặc trưng của hai ảnh
 Bước 3: kéo gần khoảng cách [[Embeddings]] của hai ảnh đó lại bằng NT-Xent Loss (thật chất chính là [[InfoNCE Loss]])
 
 ## Ứng Dụng 
-- Sử dụng để tạo ra một [[Feature Extractor]] mạnh khi dataset không có nhãn 
+- Sử dụng để tạo ra một [[Feature e]] mạnh khi dataset không có nhãn 
 ![[Pasted image 20261111092117.png]]
