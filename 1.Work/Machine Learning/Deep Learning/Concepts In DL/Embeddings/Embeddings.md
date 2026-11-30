@@ -5,4 +5,9 @@ Embeddings là các [[Vector]] chứa các giá trị số biểu diễn cho d�
 - một đặc trưng quan trọng của embeddings là hai mẫu dữ liệu có mối quan hệ tương đồng nhau thì embeddings của hai mẫu đó cũng nằm gần nhau trong không gian vector 
 - số chiều của một embedding cũng chính là số [[Hidden Feature]] của mẫu dữ liệu mà nó biểu diễn 
 ## Đo Lường Độ Tương Đồng 
-ta có thể tính độ tương đồng giữa hai embedding bằng [[Cosine Similarity|Cosine Similarity]], [[1.Work/Math For Data Science/Math/Euclidean Distance]],[[Dot product]], ... 
+ta có thể tính độ tương đồng giữa hai embedding bằng:
+- [[Cosine Similarity]]
+- [[1.Work/Math For Data Science/Math/Euclidean Distance]]
+- [[Dot product]]
+
+![[Pasted image 20261130213207.png|531]]
