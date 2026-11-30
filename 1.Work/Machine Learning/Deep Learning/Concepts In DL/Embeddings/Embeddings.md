@@ -9,5 +9,8 @@ ta có thể tính độ tương đồng giữa hai embedding bằng:
 - [[Cosine Similarity]]
 - [[1.Work/Math For Data Science/Math/Euclidean Distance]]
 - [[Dot product]]
+## Khác Biệt So Với Feature Vector
+|                                                    | Embedding | Feature Vector |
+| :------------------------------------------------: | :-------: | :------------: |
+| Các vector có ý nghĩa về<br>mặt không gian không ? |    Có     |     Không      |
 
-![[Pasted image 20261130213207.png|531]]

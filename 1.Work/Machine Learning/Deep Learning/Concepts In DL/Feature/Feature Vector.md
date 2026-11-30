@@ -2,6 +2,10 @@
 Feature Vector là một [[Vector]] dùng để biểu diễn đặc trưng cho dữ liệu (ảnh, text, ...)
 
 ## Ứng Dụng
-- dùng để đưa vào lớp [[fc]] 
+- dùng để đưa vào lớp [[FC - Fully Connected Layer]] trong bài toán [[Classification]]
+- 
 ## Khác Biệt So Với Embedding
-Các [[Embeddings]] trong embedding space có ý nghĩa về mặt không gian (embedding của mèo và sư tử gần nhau), còn feature vector thì không có ý nghĩa về mặt không gian 
+
+|                                                    | Embedding | Feature Vector |
+| :------------------------------------------------: | :-------: | :------------: |
+| Các vector có ý nghĩa về<br>mặt không gian không ? |    Có     |     Không      |
