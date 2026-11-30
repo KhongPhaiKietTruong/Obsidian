@@ -70,7 +70,8 @@ ta thực hiện tính **attention matrix**:
 $$
 A = \operatorname{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)
 $$
-công thức cuối cùng của transformer:
+### Bước 4: tổng hợp thông tin
+thực hiện tổng hợp thông tin bằng công thức:
 $$
 \operatorname{Attention}(Q,K,V)=\operatorname{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
 $$
