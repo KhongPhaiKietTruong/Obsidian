@@ -1,0 +1,2 @@
+## Định Nghĩa 
+Concat pooling là sự kết hợp của [[Mean Pooling]] nắm bắt ngữ cảnh toàn cục và [[Max Pooling|Max Pooling]] nắm bắt những ngữ cảnh nổi bật bằng cách nối hai vector pooling này lại với nhau 

@@ -7,7 +7,7 @@ Pooling là phương pháp thu gọn thông tin sao cho vẫn giữ được nh�
 - [[GAP - Global Average Pooling]] 
 - ...
 ### Temporal Pooling 
-- [[1.Work/Machine Learning/Deep Learning/CV - Computer Vision/Pooling/Temporal Pooling/Max Pooling|Max Pooling]] 
+- [[Max Pooling|Max Pooling]] 
 - [[Mean Pooling]]
 - [[Temporal Pyramid Pooling (TPP)]] 
 - ... 
