@@ -1,5 +1,6 @@
 feature map: F
-VK: visual token 
+visual token: VK 
+*** 
 ## Định Nghĩa 
 Visual token là một vector [[Feature Representation]] biểu diễn đặc trưng cho một vùng ảnh, là dạng biểu diễn đặc trưng thay cho feature map để các mô hình transformer-based có thể hiểu được (VK cũng giống như [[Token]] nhưng thay vì biểu diễn text thì nó biểu diễn ảnh)
 VK có dạng:  $$X_{token} \in (B, N, D)$$ với:

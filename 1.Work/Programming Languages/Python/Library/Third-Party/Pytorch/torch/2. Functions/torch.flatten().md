@@ -17,7 +17,7 @@ print(b.shape) # (24,)
 ```
 
 ## Ứng Dụng
-được sử dụng trong quá trình biến một feature map thành [[Vector Visual Token]]
+được sử dụng trong quá trình biến một feature map thành [[Visual Token]]
 ```python
 feature_map = torch.randn(1, 96, 32, 32)
 feature_vector = torch.flatten(feature_map, start_dim=1)
