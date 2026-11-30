@@ -15,6 +15,14 @@ trong self-attention, mỗi token gồm 3 thành phần quan trọng:
 
 ## Cơ Chế Hoạt Động
 ### Bước 1: tính Q, K, V
+giả sử đầu vào là một batch các token:
+$$
+X \in R^{N\times D}
+$$
+với: 
+- N: số lượng token (cũng chính là batch size)
+- D: số chiều của mỗi token
+
 cách tính mỗi thành phần:
 $$
 \begin{align}
@@ -23,7 +31,10 @@ $$
 &V=W_{V}X
 \end{align}
 $$
-hiểu trực quan: $Q*K$ cho ta biết mức độ liên quan, trong khi V cho chứa nội dung của thông tin mà cả hai liên quan về 
+<center>(có thể thấy rằng, QKV được tạo từ cùng một token X)</center>
+
+### Bước 2: tính Attention Score 
+hiểu trực quan: $Q\times K$ ("tìm gì" và ")cho ta biết mức độ liên quan, trong khi V cho chứa nội dung của thông tin mà cả hai liên quan về 
 để biết được mức độ "liên quan" của một từ với những từ khác trong cùng một chuỗi, ta sẽ tính **attention score**, giả sử xét token thứ i=3:
 
 $$
