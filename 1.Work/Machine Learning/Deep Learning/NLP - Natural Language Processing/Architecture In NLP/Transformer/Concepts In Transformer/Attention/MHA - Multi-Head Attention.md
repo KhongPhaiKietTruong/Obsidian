@@ -1,10 +1,9 @@
 ## Định Nghĩa 
-MHA là một cơ chế attention được sử dụng trong mô [[Transformer Model]], 
-công thức
-$$
-\operatorname{Attention}(Q,K,V)=\operatorname{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
-$$
-với mỗi lần tính công thức này là 1 head, multi-head attention là hành động tính công thức này nhiều lần thay vì chỉ một lần, lí do ta làm điều này là vì mỗi head ta tính sẽ thấy được những đặc trưng khác nhau của chuỗi (ví dụ: head 1: what, head 2: when, head 3: who, ...)
+MHA là quá trình tính nhiều phép tính attention một cách song song, mỗi phép tính như vậy được xem là một head
+
+mỗi phép tính attention có thể là [[Self-Attention]] hoặc [[Cross-Attention]] công thức tuỳ bài toán:
+
+lí do mà ta thực hiện tính nhiều head là vì mỗi head ta tính sẽ thấy được những đặc trưng khác nhau của chuỗi (ví dụ: head 1: what, head 2: when, head 3: who, ...)
 ![[Pasted image 20260921002601.png]]
 các head này có thể được tính song song với nhau trên GPU
 $$
