@@ -8,6 +8,7 @@ Visual token là một vector [[Feature Representation]] biểu diễn đặc tr
 ### Feature Map-based Tokenization 
 Dùng một [[Feature Extractor]] để trích xuất đặc trưng từ ảnh, sau đó ta biến F đó thành các visual token bằng các bước sau:
 - flatten [[Spatial Size]] của F: (B, C, H, W) -> (B, C, H\*W)
-- ta xem mỗi vị trí trong F có toạ độ (i, j) $\in$ (H, W) là một visual token 
+- ta xem mỗi vị trí có toạ độ (b, :, i, j) $\in$ (B, C, H, W) của F là một visual token
+- 
 ## Ứng Dụng
 - dùng làm input cho các kiến trúc Transformer-based (như [[VLM]], [[ViT]], ...)
