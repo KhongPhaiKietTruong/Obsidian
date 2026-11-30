@@ -18,7 +18,7 @@ trong self-attention, mỗi token gồm 3 thành phần quan trọng:
 
 ## Cơ Chế Hoạt Động
 ### Bước 1: tính Q, K, V
-giả sử đầu vào là một batch các token:
+giả sử đầu vào là một chuỗi gồm các token:
 $$
 X \in R^{N\times D}
 $$
