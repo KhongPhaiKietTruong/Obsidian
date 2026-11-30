@@ -2,10 +2,12 @@
 nn.MultiheadAttention là một [[1.Work/OOP/Theory/Class|Class]] dùng để thực hiện [[MHA - Multi-Head Attention]] ([[Self-Attention]] hoặc [[Cross-Attention]])
 cú pháp:
 ```python
-mha = nn.MultiheadAttention(embed_dim, num_heads, dropout=0.0, batch_first=False)
+mha = nn.MultiheadAttention(embed_dim, num_heads, kdim, vdim, dropout=0.0, batch_first=False)
 ```
 - embed_dim: số chiều [[Embeddings]] của mỗi token input 
 - num_heads: số lượng head 
+- kdim:
+- vdim:
 - dropout: tỉ lệ [[Drop Out]] 
 - batch_first: tensor input có chiều đầu tiên thể hiện batch size 
 
