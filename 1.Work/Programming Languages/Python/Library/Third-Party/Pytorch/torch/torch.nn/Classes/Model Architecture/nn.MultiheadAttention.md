@@ -4,10 +4,15 @@ cú pháp:
 ```python
 mha = nn.MultiheadAttention(embed_dim, num_heads, dropout=0.0, batch_first=False)
 ```
-- embed_dim: số chiều [[Embeddings]] của mỗi token input (phổ biến = 128)
-- num_heads: số lượng head (phổ biến = 4)
+- embed_dim: số chiều [[Embeddings]] của mỗi token input 
+- num_heads: số lượng head 
 - dropout: tỉ lệ [[Drop Out]] 
-- batch_first: tensor input có chiều đầu tiên thể hiện batch size (phổ)
+- batch_first: tensor input có chiều đầu tiên thể hiện batch size 
+
+giá trị mặc định thường sử dụng:
+```python
+mha = nn.MultiheadAttention(embed_dim=128, num_heads=4, dropout=0.1, batch_first=True)
+```
 ## Sử Dụng 
 cú pháp:
 ```python
