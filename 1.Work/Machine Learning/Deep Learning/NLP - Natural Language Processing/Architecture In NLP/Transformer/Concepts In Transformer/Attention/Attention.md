@@ -1,1 +1,2 @@
-Là cơ chế cho phép ta gán trọng số vào các thành phần thông tin quan trọng của chuỗi khi đang xử lí tại một vị trí cụ thể 
+## Định Nghĩa 
+Attention là cơ chế cho phép ta gán trọng số vào các thành phần quan trọng của dữ liệu thay vì phải xử lí tất cả cùng một lúc 

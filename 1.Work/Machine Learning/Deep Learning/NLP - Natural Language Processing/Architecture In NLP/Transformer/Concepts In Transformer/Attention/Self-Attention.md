@@ -1,10 +1,13 @@
 kí hiệu: $A^{t}$ 
 
-Self-attention là trọng số attention của một [[Token]] đối với tất cả token trong cùng một chuỗi bao gồm cả chính nó, cơ chế này cho phép một token "nhìn" với các token khác 
+## Định Nghĩa 
+Self-attention là cơ chế tính trọng số attention của một [[Token]] đối với tất cả token trong cùng một chuỗi bao gồm cả chính nó, cơ chế này cho phép một token "nhìn" với các token khác 
+
 ví dụ:
 "The cat didn’t cross the street because it was tired.”
 khi xử lí "it", model sẽ gán trọng số attention cao cho "cat" vì hai từ này liên quan đến nhau 
 
+## Thành Phần 
 mỗi self-attention gồm 3 thành phần:
 - **Q (Query): tôi đang tìm gì ?**
 - **K (Key): tôi đang chứa thông tin gì ?** 
