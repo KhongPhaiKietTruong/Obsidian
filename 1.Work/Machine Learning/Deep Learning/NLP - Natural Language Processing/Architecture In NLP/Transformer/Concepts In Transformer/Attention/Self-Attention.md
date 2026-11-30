@@ -56,7 +56,9 @@ $$
 
 $s_{ij}$ chính là các logits thô, giá trị của $s_{ij}$ càng cao thì nghĩa là mức độ liên quan của token thứ i đến token thứ j cao  
 
-transformer không sử dụng trực tiếp giá trị này mà tiến hành scale nó để giá trị không rơi vào vùng bão hòa của [[Softmax]]:
+
+### Bước 3: scale và softmax
+transformer không sử dụng trực tiếp các giá trị trong $QK^T$ mà tiến hành scale nó để giá trị không rơi vào vùng bão hòa của [[Softmax]]:
 $$
 \frac{QK^T}{\sqrt{d_k}}
 $$
