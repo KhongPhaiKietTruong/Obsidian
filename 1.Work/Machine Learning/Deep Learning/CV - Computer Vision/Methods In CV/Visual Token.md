@@ -13,6 +13,6 @@ VK có dạng:  $$X_{token} \in (B, N, D)$$ với:
 Dùng một [[Feature Extractor]] để trích xuất đặc trưng từ ảnh, sau đó ta biến F đó thành các VK bằng các bước sau:
 - flatten [[Spatial Size]] của F: (B, C, H, W) -> (B, C, H\*W)
 - ta xem mỗi vị trí có toạ độ (b, :, i, j) $\in$ (B, C, H, W) của F là một VK, do đó ta sắp xếp lại: (B, C, H\*W) -> (B, H\*W, C) (có H*\W VK, mỗi VK có C chiều )
-- 
+- th
 ## Ứng Dụng
 - dùng làm input cho các kiến trúc Transformer-based (như [[VLM]], [[ViT]], ...)
