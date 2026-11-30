@@ -9,6 +9,7 @@
 	- Visual Grounding 
 	- image captioning 
 - image-retrievial 
+- re-idenitification (Re-ID)
 - fine-grained feature learning 
 - anomoly detecion
 - self-supervised learning 
