@@ -22,7 +22,9 @@ cú pháp:
 output, attn_weights = mha(query, key, value, need_weights=False)
 ```
 với:
-- query, key, value chính là embedding input, 
+- query, key, value chính là embedding input, shape của 3 thành này (B, N, D): 
+	- số chiều embedding D của key có thể khác value nếu có chỉ định tham số kdim và vdim
+	- số lượng token của query có thể khác hai thằng còn lại
 - output: embedding phiên bản được cải thiện chất lượng của embedding của input, có shape giống input
 - attn_weights: ma trận trọng số attention, thường ít được sử dụng (thường dùng trong việc vẽ attention map, nghiên cứu)
 
