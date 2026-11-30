@@ -8,10 +8,10 @@ ví dụ:
 khi xử lí "it", model sẽ gán trọng số attention cao cho "cat" vì hai từ này liên quan đến nhau 
 
 ## Thành Phần 
-mỗi self-attention sử dụng 3 thành phần quan trọng:
-- **Q (Query)**: tôi đang tìm gì ?
-- **K (Key)**: tôi đang chứa thông tin gì ?
-- **V (Value)**: tôi sẽ đóng góp thông tin gì vào token đang xét nếu tôi có sự liên quan đến token đó
+trong self-attention, mỗi token gồm 3 thành phần quan trọng:
+- **Q (Query)**: token này đang tìm gì ?
+- **K (Key)**: token này có thông tin gì ?
+- **V (Value)**: token này cung cấp nội dung gì về các thông tin ?
 cách tính mỗi thành phần:
 $$
 \begin{align}
@@ -20,7 +20,7 @@ $$
 &V=W_{V}X
 \end{align}
 $$
-hiểu trực quan: QK (nhân) cho ta biết mức độ liên quan, trong khi V cho chứa thông tin mà cả hai liên quan về
+hiểu trực quan: $Q*K$ cho ta biết mức độ liên quan, trong khi V cho chứa nội dung của thông tin mà cả hai liên quan về 
 để biết được mức độ "liên quan" của một từ với những từ khác trong cùng một chuỗi, ta sẽ tính **attention score**, giả sử xét token thứ i=3:
 
 $$
