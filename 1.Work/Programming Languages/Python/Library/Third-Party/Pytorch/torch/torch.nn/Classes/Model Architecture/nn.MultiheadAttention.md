@@ -15,7 +15,8 @@ cú pháp:
 output, attn_weights = mha(query, key, value)
 ```
 với:
-- 
+- output: embedding phiên bản được cải thiện chất lượng của embedding của input, có shape giống input
+- attn_weights: ma trận trọng số attention, thường ít được sử dụng (thường dùng trong việc vẽ attention map, nghiên cứu)
 code ví dụ:
 ```python
 mha = nn.MultiheadAttention(embed_dim=128, num_heads=4, dropout=0.1, batch_first=True)
