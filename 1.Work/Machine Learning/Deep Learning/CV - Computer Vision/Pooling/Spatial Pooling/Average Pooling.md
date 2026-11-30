@@ -1,1 +1,0 @@
-lấy giá trị trung bình của các phần tử nằm trong ma trận pool 

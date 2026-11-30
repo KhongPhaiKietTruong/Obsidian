@@ -2,8 +2,8 @@
 Pooling là phương pháp thu gọn thông tin sao cho vẫn giữ được những thông tin hữu ích/quan trọng 
 ## Các Loại Pooling
 ### Spatial Pooling
-- [[1.Work/Machine Learning/Deep Learning/CV - Computer Vision/Pooling/Spatial Pooling/Max Pooling|Max Pooling]] 
-- [[Average Pooling]]
+- [[Spatial Max Pooling|Spatial Max Pooling]] 
+- [[Spatial Average Pooling]]
 - [[GAP - Global Average Pooling]] 
 - ...
 ### Temporal Pooling 

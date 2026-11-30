@@ -1,4 +1,4 @@
-nn.AdaptiveAveragePool2d dùng để áp dụng [[Average Pooling]] lên một [[Tensor]]
+nn.AdaptiveAveragePool2d dùng để áp dụng [[Spatial Average Pooling]] lên một [[Tensor]]
 
 cú pháp: 
 ```python
