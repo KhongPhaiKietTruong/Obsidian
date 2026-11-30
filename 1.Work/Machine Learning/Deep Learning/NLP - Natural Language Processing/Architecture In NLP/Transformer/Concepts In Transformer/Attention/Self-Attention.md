@@ -34,7 +34,7 @@ $$
 <center>(có thể thấy rằng, QKV được tạo từ cùng một token X)</center>
 
 ### Bước 2: tính Attention Score 
-hiểu trực quan: $Q\times K$ ("tìm gì" và ")cho ta biết mức độ liên quan, trong khi V cho chứa nội dung của thông tin mà cả hai liên quan về 
+hiểu trực quan: $Q\times K$ ("tìm gì" và "đang có gì"), ta tính điều này giữa một token so với các token cho ta biết mức độ liên quan của , trong khi V cho chứa nội dung của thông tin mà cả hai liên quan về 
 để biết được mức độ "liên quan" của một từ với những từ khác trong cùng một chuỗi, ta sẽ tính **attention score**, giả sử xét token thứ i=3:
 
 $$
