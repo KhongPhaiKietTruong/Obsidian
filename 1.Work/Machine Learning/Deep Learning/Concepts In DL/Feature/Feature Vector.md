@@ -3,7 +3,7 @@ Feature Vector là một [[Vector]] dùng để biểu diễn đặc trưng cho 
 
 ## Ứng Dụng
 - dùng để đưa vào lớp [[FC - Fully Connected Layer]] trong bài toán [[Classification]]
-- 
+- ...
 ## Khác Biệt So Với Embedding
 
 |                                                    | Embedding | Feature Vector |
