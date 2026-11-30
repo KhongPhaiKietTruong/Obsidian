@@ -8,7 +8,7 @@ với:
 - hidden_size là số chiều của [[Hidden State]] 
 - là số lượng lớp LSTM xếp chồng lên nhau (giá trị > 1 tạo thành [[Deep RNN]])
 
-lớp này nhận vào một [[Tensor]] có hình dạng: (B, T, N) và trả về 2 giá trị là rnn_out và tuple ($h_{n}$, $c_{n}$) với 
+lớp này nhận vào một [[Tensor]] có hình dạng: (B, T, N) và trả về 2 giá trị là rnn_out và tuple ($h_{n}$, $c_{n}$) 
 với:
 - B là số lượng batch 
 - T là số lượng time step 
