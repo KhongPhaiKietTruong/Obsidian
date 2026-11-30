@@ -16,9 +16,10 @@ mha = nn.MultiheadAttention(embed_dim=128, num_heads=4, dropout=0.1, batch_first
 ## Sử Dụng 
 cú pháp:
 ```python
-output, attn_weights = mha(query, key, value)
+output, attn_weights = mha(query, key, value, need_weights=False)
 ```
 với:
+- query, key, value chính là embedding input, shape của 3 thành phần này phải giống nhau
 - output: embedding phiên bản được cải thiện chất lượng của embedding của input, có shape giống input
 - attn_weights: ma trận trọng số attention, thường ít được sử dụng (thường dùng trong việc vẽ attention map, nghiên cứu)
 
