@@ -12,6 +12,9 @@ trong self-attention, mỗi token gồm 3 thành phần quan trọng:
 - **Q (Query)**: token này đang tìm gì ?
 - **K (Key)**: token này có thông tin gì ?
 - **V (Value)**: token này cung cấp nội dung gì về các thông tin ?
+
+## Cơ Chế Hoạt Động
+### Bước 1: tính Q, K, V
 cách tính mỗi thành phần:
 $$
 \begin{align}
