@@ -4,10 +4,10 @@ cú pháp:
 ```python
 mha = nn.MultiheadAttention(embed_dim, num_heads, kdim=None, vdim=None, dropout=0.0, batch_first=False)
 ```
-- embed_dim: số chiều [[Embeddings]] của mỗi token input 
+- embed_dim: số chiều [[Embeddings]] của **query** và cũng là số chiều của ouput 
 - num_heads: số lượng head 
-- kdim: số chiều của embedding key
-- vdim: số chiều của embedding value
+- kdim: số chiều của embedding **key**
+- vdim: số chiều của embedding **value**
 - dropout: tỉ lệ [[Drop Out]] 
 - batch_first: tensor input có chiều đầu tiên thể hiện batch size 
 
