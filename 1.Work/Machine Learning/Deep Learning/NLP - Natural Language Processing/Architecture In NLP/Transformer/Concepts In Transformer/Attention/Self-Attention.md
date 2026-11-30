@@ -13,6 +13,9 @@ trong self-attention, mỗi token gồm 3 thành phần quan trọng:
 - **K (Key)**: token này có thông tin gì ?
 - **V (Value)**: token này cung cấp nội dung gì về các thông tin ?
 
+## Ứng Dụng
+
+
 ## Cơ Chế Hoạt Động
 ### Bước 1: tính Q, K, V
 giả sử đầu vào là một batch các token:
@@ -72,6 +75,10 @@ A = \operatorname{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)
 $$
 ### Bước 4: tổng hợp thông tin
 thực hiện tổng hợp thông tin bằng công thức:
+$$
+Output=AV
+$$
+hay:
 $$
 \operatorname{Attention}(Q,K,V)=\operatorname{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
 $$
