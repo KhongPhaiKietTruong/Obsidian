@@ -4,8 +4,9 @@ AutoEncoder là một kiến trúc học không giám sát với ý tưởng né
 Các thành phần chính của AutoEncoder gồm:
 - [[Encoder]]
 - Bottleneck / Latent Space 
-- [[Decoder]]![[Pasted image 20261001212657.png|448]]
+- [[Decoder]]![[Pasted image 20261001212657.png|415]]
 ## Ứng Dụng 
 - Phát hiện bất thường (dữ liệu bất thường thì sai số tái tạo sẽ cao)
 - Khử nhiễu 
 - Giảm chiều dữ liệu 
+## Biến Thể 
