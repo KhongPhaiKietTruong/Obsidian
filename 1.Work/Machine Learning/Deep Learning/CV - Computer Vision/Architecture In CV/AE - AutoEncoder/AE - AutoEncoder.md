@@ -10,4 +10,4 @@ Các thành phần chính của AutoEncoder gồm:
 - Khử nhiễu 
 - Giảm chiều dữ liệu 
 ## Biến Thể 
-- DAE
+- [[DAE - Denoising AutoEncoder]] 
