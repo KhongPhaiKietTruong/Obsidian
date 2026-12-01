@@ -24,7 +24,6 @@ $$
 
 ## 4. Code Mẫu 
 ```python
-
 import torch
 import torch.nn.functional as F
 
@@ -33,6 +32,7 @@ def train_one_epoch(
     labeled_loader,
     unlabeled_loader,
     optimizer,
+    criterion,
     device,
     threshold=0.95,
     lambda_u=1.0,
@@ -63,7 +63,7 @@ def train_one_epoch(
 
         # 1. Supervised loss
         logits_x = model(x)
-        loss_sup = F.cross_entropy(logits_x, y)
+        loss_sup = criterion(logits_x, y)
 
         # 2. Generate pseudo-labels using weak augmentation
         with torch.no_grad():
@@ -71,7 +71,6 @@ def train_one_epoch(
             probs = torch.softmax(logits_uw, dim=1)
 
             confidence, pseudo_labels = probs.max(dim=1)
-
             mask = (confidence >= threshold).float()
 
         # 3. Predict strong augmented images
@@ -79,11 +78,7 @@ def train_one_epoch(
 
         # 4. Unsupervised loss
         loss_unsup = (
-            F.cross_entropy(
-                logits_us,
-                pseudo_labels,
-                reduction="none"
-            ) * mask
+            criterion(logits_us, pseudo_labels) * mask
         ).mean()
 
         # 5. Total loss
@@ -107,5 +102,4 @@ def train_one_epoch(
         "unsup_loss": total_unsup_loss / num_steps,
         "mask_ratio": total_mask / num_steps,
     }
-
 ```
