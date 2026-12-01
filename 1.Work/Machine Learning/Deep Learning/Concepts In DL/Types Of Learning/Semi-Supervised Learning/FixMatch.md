@@ -24,30 +24,88 @@ $$
 
 ## 4. Code Mẫu 
 ```python
-for (x, y), (u_w, u_s) in zip(labeled_loader, unlabeled_loader):
 
-    # Labeled branch
-    logits_x = model(x)
-    loss_sup = criterion(logits_x, y)
+import torch
+import torch.nn.functional as F
 
-    # Unlabeled branch
-    with torch.no_grad():
-        logits_uw = model(u_w)
-        probs = torch.softmax(logits_uw, dim=1)
-        confidence, pseudo_labels = probs.max(dim=1)
-        mask = confidence.ge(threshold).float()
+def train_one_epoch(
+    model,
+    labeled_loader,
+    unlabeled_loader,
+    optimizer,
+    device,
+    threshold=0.95,
+    lambda_u=1.0,
+):
+    model.train()
 
-    logits_us = model(u_s)
+    total_loss = 0.0
+    total_sup_loss = 0.0
+    total_unsup_loss = 0.0
+    total_mask = 0.0
+    num_steps = 0
 
-    loss_unsup = (
-        F.cross_entropy(logits_us, pseudo_labels, reduction="none")
-        * mask
-    ).mean()
+    unlabeled_iter = iter(unlabeled_loader)
 
-    # Combine losses
-    loss = loss_sup + lambda_u * loss_unsup
+    for x, y in labeled_loader:
 
-    optimizer.zero_grad()
-    loss.backward()
-    optimizer.step()
+        # Get unlabeled batch
+        try:
+            u_w, u_s = next(unlabeled_iter)
+        except StopIteration:
+            unlabeled_iter = iter(unlabeled_loader)
+            u_w, u_s = next(unlabeled_iter)
+
+        x = x.to(device)
+        y = y.to(device)
+        u_w = u_w.to(device)
+        u_s = u_s.to(device)
+
+        # 1. Supervised loss
+        logits_x = model(x)
+        loss_sup = F.cross_entropy(logits_x, y)
+
+        # 2. Generate pseudo-labels using weak augmentation
+        with torch.no_grad():
+            logits_uw = model(u_w)
+            probs = torch.softmax(logits_uw, dim=1)
+
+            confidence, pseudo_labels = probs.max(dim=1)
+
+            mask = (confidence >= threshold).float()
+
+        # 3. Predict strong augmented images
+        logits_us = model(u_s)
+
+        # 4. Unsupervised loss
+        loss_unsup = (
+            F.cross_entropy(
+                logits_us,
+                pseudo_labels,
+                reduction="none"
+            ) * mask
+        ).mean()
+
+        # 5. Total loss
+        loss = loss_sup + lambda_u * loss_unsup
+
+        # 6. Backpropagation
+        optimizer.zero_grad()
+        loss.backward()
+        optimizer.step()
+
+        # Statistics
+        total_loss += loss.item()
+        total_sup_loss += loss_sup.item()
+        total_unsup_loss += loss_unsup.item()
+        total_mask += mask.mean().item()
+        num_steps += 1
+
+    return {
+        "loss": total_loss / num_steps,
+        "sup_loss": total_sup_loss / num_steps,
+        "unsup_loss": total_unsup_loss / num_steps,
+        "mask_ratio": total_mask / num_steps,
+    }
+
 ```
