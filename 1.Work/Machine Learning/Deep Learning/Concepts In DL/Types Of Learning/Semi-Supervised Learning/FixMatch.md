@@ -21,3 +21,33 @@ $$
 - $\mathcal{L}_s$: Supervised Cross-Entropy loss.
 - $\mathcal{L}_u$: Unsupervised consistency loss.
 - $\lambda_u$: Hệ số cân bằng (thường đặt mặc định $\lambda_u = 1$, rất ít phải tinh chỉnh).
+
+## 4. Code Mẫu 
+```python
+for (x, y), (u_w, u_s) in zip(labeled_loader, unlabeled_loader):
+
+    # Labeled branch
+    logits_x = model(x)
+    loss_sup = criterion(logits_x, y)
+
+    # Unlabeled branch
+    with torch.no_grad():
+        logits_uw = model(u_w)
+        probs = torch.softmax(logits_uw, dim=1)
+        confidence, pseudo_labels = probs.max(dim=1)
+        mask = confidence.ge(threshold).float()
+
+    logits_us = model(u_s)
+
+    loss_unsup = (
+        F.cross_entropy(logits_us, pseudo_labels, reduction="none")
+        * mask
+    ).mean()
+
+    # Combine losses
+    loss = loss_sup + lambda_u * loss_unsup
+
+    optimizer.zero_grad()
+    loss.backward()
+    optimizer.step()
+```
