@@ -9,5 +9,6 @@ Các thành phần chính của AutoEncoder gồm:
 - Phát hiện bất thường (dữ liệu bất thường thì sai số tái tạo sẽ cao)
 - Khử nhiễu 
 - Giảm chiều dữ liệu 
-## Kiến
+## Kiến Trúc Cụ Thể 
+- [[CAE - Convolutional AutoEncoder]] 
 - [[DAE - Denoising AutoEncoder]] 
