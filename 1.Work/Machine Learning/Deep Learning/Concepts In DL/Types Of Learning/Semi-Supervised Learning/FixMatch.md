@@ -5,7 +5,7 @@ FixMatch là một phương pháp [[Semi-Supervised Learning]] kết hợp hai k
 ## 2. Cơ Chế Hoạt Động 
 Quy trình huấn luyện trong mỗi mini-batch gồm 2 nhánh song song:
 ### A. Nhánh có nhãn
-- Áp dụng weak augmentation thông thường (như random flip, crop).
+- Áp dụng train augmentation thông thường (như random flip, crop).
 - sử dụng [[Cross-Entropy Loss]]
 ### B. Nhánh không nhãn
 Với mỗi mẫu không nhãn $u_b$:
