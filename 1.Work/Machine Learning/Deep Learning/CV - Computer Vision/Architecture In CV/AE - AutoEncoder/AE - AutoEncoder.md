@@ -1,5 +1,5 @@
 ## Định Nghĩa 
-AutoEncoder là một kiến trúc học không giám sát với ý tưởng nén dữ liệu đầu vào thành một dạng cô đọng, sau đó thực hiện khôi phục lại dữ liệu ban đầu từ phần cô đọng đó 
+AutoEncoder là một kiến trúc học không giám sát với ý tưởng nén dữ liệu đầu vào thành một dạng cô đọng, sau đó thực hiện khôi phục lại dữ liệu ban đầu từ phần cô đọng đó rồi so sánh giữa dữ liệu do nó tái tạo được với dữ liệu gốc để học
 
 Các thành phần chính của AutoEncoder gồm:
 - [[Encoder]]
