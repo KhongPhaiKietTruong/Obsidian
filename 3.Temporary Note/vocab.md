@@ -24,3 +24,4 @@ drop-in (adj):
 concert (v): 
 quantifiable (adj): 
 write-up (n): bản tường thuật 
+
