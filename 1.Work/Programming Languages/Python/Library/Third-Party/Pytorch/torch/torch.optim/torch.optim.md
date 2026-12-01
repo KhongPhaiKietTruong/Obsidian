@@ -1,4 +1,5 @@
 ## Định Nghĩa 
+torch.optim là module nằm trong thư viện pytorch dùng để định nghĩa các loại [[Optimizer]] 
 
 ## Code 
 ```python
