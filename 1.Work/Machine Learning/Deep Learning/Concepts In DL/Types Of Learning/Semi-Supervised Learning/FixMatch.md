@@ -23,6 +23,7 @@ $$
 - $\lambda_u$: Hệ số cân bằng (thường đặt mặc định $\lambda_u = 1$, rất ít phải tinh chỉnh).
 
 ## 4. Code Mẫu 
+do số lượng unlabeled data áp đảo so với labeled nên ta sẽ đặt batch size của unlabel_loader nhiều hơn so với labeled_loader
 ```python
 import torch
 import torch.nn.functional as F
