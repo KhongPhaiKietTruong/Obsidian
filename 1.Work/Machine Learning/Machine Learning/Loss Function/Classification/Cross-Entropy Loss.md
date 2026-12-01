@@ -18,5 +18,5 @@ $$
 Loss \in [0, +\infty)
 $$
 ## Sử Dụng 
-- [[Image Classification|Image Classification]] nhiều lớp 
+- [[1.Work/Machine Learning/Deep Learning/CV - Computer Vision/Tasks In CV/Image Classification/Image Classification|Image Classification]] nhiều lớp 
 - [[Image Segmentation]]: thực hiện trên mỗi pixel, giả sử với ảnh (1, 3, 224, 224) thì mỗi pixel chính là một vector phân phối xác xuất (1, C, 1, 1)

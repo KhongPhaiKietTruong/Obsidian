@@ -7,7 +7,7 @@ các kích thước ảnh phổ biến:
 
 Các yếu tố ảnh hưởng đến việc chọn kích thước ảnh để đưa vào model:
 - kích thước ảnh gốc
-- tác vụ đang thực hiện: [[1.Work/Machine Learning/Machine Learning/Type Of Tasks In ML/Classification/Classification|Classification]] thì không cần kích thước ảnh quá lớn còn segmentation thì cần (nhất là medical)
+- tác vụ đang thực hiện: [[1.Work/Machine Learning/Machine Learning/Type Of Tasks In ML/Image Classification/Image Classification|Image Classification]] thì không cần kích thước ảnh quá lớn còn segmentation thì cần (nhất là medical)
 
 các nguyên tắc:
 - kích thước ảnh (cả chiều cao lẫn chiều rộng): là bội số của **16** (vd: 256x256)

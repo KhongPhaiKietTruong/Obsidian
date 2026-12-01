@@ -7,7 +7,7 @@ Cách chọn batch size tuỳ thuộc rất nhiều vào:
 - VRAM của GPU
 batch size thường có giá trị là bội số của 8 như: 8, 16, 32, 64, ... nếu chọn batch size quá to có thể dẫn đến OOM, còn batch size quá nhỏ có thể gây nhiễu trong quá trình model học
 các batch size phổ biến cho từng dạng toán:
-- [[1.Work/Machine Learning/Machine Learning/Type Of Tasks In ML/Classification/Classification|Classification]]: 32-128
+- [[1.Work/Machine Learning/Machine Learning/Type Of Tasks In ML/Image Classification/Image Classification|Image Classification]]: 32-128
 - [[Image Segmentation]], [[Object Detection]]: 4-16 
 
 ## Mối Quan Hệ Với Learning Rate 
