@@ -6,9 +6,12 @@ CAE là một dạng kiến trúc cụ thể của [[AE - AutoEncoder]] khi sử
 - Image Reconstruction 
 - Image Compression 
 ## Nhược Điểm 
-- CAE có thể tái tạo anomoly trong ảnh (ảnh hưởng đến tác vụ anomoly detection)
-- Khó phát hiện anomoly có kích thước nhỏ (có thể giảm bớt bằng cách sử dụng nhiều feature map có scale khác nhau) 
-
+### Tái tạo anomoly
+CAE có thể tái tạo anomoly trong ảnh làm ảnh hưởng đến tác vụ anomoly detection
+giải pháp: giảm capacity của model, tăng độ nén của bottleneck 
+### Anomoly kích thước nhỏ
+Khó phát hiện anomoly có kích thước nhỏ 
+giải pháp: kết hợp đặc trưng đa tỉ lệ 
 ## So Sánh 
 
 |                    | CAE   | U-Net |
