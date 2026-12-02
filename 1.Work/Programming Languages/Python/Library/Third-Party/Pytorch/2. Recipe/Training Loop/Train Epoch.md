@@ -50,6 +50,7 @@ def train_epoch(model, dataloader, criterion, optimizer, device, scaler):
 		# bước 4: reset và tính gradient
 		​scaler.step(optimizer)
 		scaler.update()
+		
 ```
 
 
