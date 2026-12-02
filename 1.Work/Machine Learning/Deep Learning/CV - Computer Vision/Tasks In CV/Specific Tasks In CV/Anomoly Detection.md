@@ -12,7 +12,7 @@ phương pháp thường dùng là [[CAE - Convolutional AutoEncoder]]:
 - train model CAE học cách tái tạo ảnh bình thường (loss thường là [[MSE - Mean Squared Error]] cho mỗi giá trị pixel) 
 - ở giai đoạn inference, đưa ảnh mới vào và yêu cầu model tái tạo lại ảnh đó
 - sau đó, tuỳ theo ta tác vụ muốn thực hiện mà xác định xem tính reconstruction error cho toàn bộ ảnh hay cho từng pixel
-- với việc tính trên toàn bộ ảnh, ta sẽ phân loại được ảnh có anomoly hay không, còn nếu tính trên từng pixel thì ta đang thực hiện dạng segmentation
+- với việc tính trên toàn bộ ảnh, ta sẽ phân loại được ảnh có anomoly hay không, còn nếu tính trên từng pixel thì tạo ra anomoly map, sau đó ta áp threshold cho từng pixel để ra được [[Segmentation Mask]] 
 ### Embedding Methods 
 phương pháp phổ biến nhất là patchcore 
 bao gồm 4 bước cơ bản:
