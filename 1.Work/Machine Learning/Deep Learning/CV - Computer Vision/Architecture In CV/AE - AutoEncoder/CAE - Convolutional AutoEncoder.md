@@ -1,5 +1,5 @@
 ## Định Nghĩa 
-CAE là một dạng kiến trúc cụ thể của [[AE - AutoEncoder]] khi sử dụng các lớp [[Convolution]] 
+CAE là một dạng kiến trúc cụ thể của [[AE - AutoEncoder]] khi sử dụng các lớp [[Convolution]] (conv bình thường ở [[Encoder]] và [[Transposed Convolution]] hoặc [[Upsampling]] ở [[Decoder]])
 
 ## Ứng Dụng 
 - Khử nhiễu ảnh
