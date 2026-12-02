@@ -10,7 +10,9 @@ chia thành hai dạng chính là [[1.Work/Machine Learning/Machine Learning/Typ
 ### Reconstruct-based Methods 
 phương pháp thường dùng là [[CAE - Convolutional AutoEncoder]]:
 - train model CAE học cách tái tạo ảnh bình thường (loss thường là [[MSE - Mean Squared Error]] cho mỗi giá trị pixel) 
-- ở giai đoạn inference, đưa ảnh mới vào và yêu cầu model tái tạo lại ảnh đó, tính reconstruction error bằng ảnh gốc và ảnh vừa tái tạo ra, nếu giá trị cao thì ảnh đó có chứa anomoly  ([[AE - AutoEncoder]])
+- ở giai đoạn inference, đưa ảnh mới vào và yêu cầu model tái tạo lại ảnh đó
+- sau đó, tuỳ theo ta tác vụ muốn thực hiện mà xác định xem tính reconstruction error cho toàn bộ ảnh hay cho từng pixel
+- với việc tính trên toàn bộ ảnh, ta sẽ phân loại được ảnh có anomoly hay không, còn nếu tính trên từng pixel thì ta đang thực hiện dạng segmentation
 ### Embedding Methods 
 phương pháp phổ biến nhất là patchcore 
 bao gồm 4 bước cơ bản:
