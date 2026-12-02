@@ -6,3 +6,9 @@ cách phương pháp upsampling phổ biến:
 - [[Nearest Neighbor Interpolation]]
 - [[Bilinear Interpolation]]
 - [[Transposed Convolution]] 
+
+## So Sánh 
+
+|                            | Tranpose Conv | Upsampling |
+| -------------------------- | ------------- | ---------- |
+| Có chứa tham số học được ? | Có            | Không      |

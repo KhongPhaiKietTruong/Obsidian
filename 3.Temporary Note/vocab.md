@@ -24,4 +24,6 @@ drop-in (adj):
 concert (v): 
 quantifiable (adj): 
 write-up (n): bản tường thuật 
+artifact (n): hiện vật, thành phẩm, 
+checkerboard (n): hi
 
