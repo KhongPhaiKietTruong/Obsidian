@@ -1,0 +1,1 @@
+tỉ lệ nén chưa đủ lớn (mới 6x)
