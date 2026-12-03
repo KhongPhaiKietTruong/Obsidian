@@ -11,7 +11,7 @@ thiết kế của thư viện transformers gồm 5 loại [[1.Work/OOP/Theory/C
 ## Các Kiến Trúc Phố Biến 
 Trong transformers có rất nhiều kiến trúc phổ biến cho nhiều tác vụ khác nhau
 ### CNN-Based
-- [[1.Work/Machine Learning/Deep Learning/CV - Computer Vision/Architecture In CV/Resnet/ResNet|ResNet]]
+- [[ResNet|ResNet]]
 - [[ConvNeXt]]
 - [[EfficientNet]]
 ### Transformer-Based 

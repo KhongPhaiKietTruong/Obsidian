@@ -1,0 +1,2 @@
+Thực hiện huấn luyện tiếp trên các block/layer cuối của [[1.Work/OLP AI/Computer Vision Architecture/Backbone|Backbone]] và [[1.Work/AI/Deep Learning/Concepts In DL/Model Architecture/Head|Head]] 
+![[Pasted image 20260923161818.png]]

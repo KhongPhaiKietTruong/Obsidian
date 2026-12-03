@@ -1,4 +1,4 @@
-xem thêm ở [[1.Work/Machine Learning/Deep Learning/Concepts In DL/Normalization/Activation Normalization/Batch Norm]] 
+xem thêm ở [[Batch Norm]] 
 ```python
 nn.BatchNorm1d(num_features)
 ```

@@ -1,0 +1,1 @@
+Valid Convolution là loại tích chập mà ma trận gốc không có thêm [[1.Work/AI/Deep Learning/CV - Computer Vision/Basic Concepts/Hyperparameters In CV/Padding/Padding|Padding]] (có [[Stride]] vẫn được), khiến [[Feature Map]] bị nhỏ hơn ma trận gốc 
