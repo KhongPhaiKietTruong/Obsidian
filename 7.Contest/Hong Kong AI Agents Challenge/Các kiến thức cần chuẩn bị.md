@@ -1,6 +1,6 @@
 LLM APIs
 LangGraph 
 RAG 
-Function Calling 
+**Function Calling** 
 FastAPI 
 Docker 
