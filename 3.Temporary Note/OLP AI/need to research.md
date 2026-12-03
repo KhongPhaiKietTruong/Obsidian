@@ -45,4 +45,5 @@ CV
 	- [ ] Joint Embedding.
 	- [ ] Cross-modal Alignment.
 	- [ ] Multimodal Fusion.
+- [ ] ADK 
 
