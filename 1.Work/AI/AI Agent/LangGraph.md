@@ -7,5 +7,5 @@ LangGraph là framework thuộc hệ sinh thái của [[LangChain]] dùng để 
 
 ## Các Khái Niệm Chính 
 ### State
-State là các thông tin được agent nắm giữ hiện tại (input người dùng, kết quả từ bước trước, )
+State là các thông tin được agent nắm giữ hiện tại (input người dùng, kết quả từ bước trước
 ### 
