@@ -1,2 +1,2 @@
 ## Định Nghĩa
-LangChain là một framework giúp kết nối các LLMs vào ứng dụng 
+LangChain là một framework giúp LLMs có thể sử dụng các công cụ để đọc file, lướt web, ... 
