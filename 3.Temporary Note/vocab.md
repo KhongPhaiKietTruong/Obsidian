@@ -12,3 +12,5 @@ write-up (n): bản tường thuật
 artifact (n): hiện vật, thành phẩm
 semi-final (n): vòng bán kết 
 brevity (n): sự ngắn gọn, súc tích 
+rehabilitate (v):
+rehabilitation (n): 
