@@ -1,0 +1,3 @@
+## Định Nghĩa 
+Human-In-The-Loop là cơ chế cho phép con người tham gia vào quá trình xử lí của AI thay vì để nó làm tất cả
+ví dụ: xem và duyệt nội dung của email do AI, ... 
