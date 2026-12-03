@@ -10,4 +10,4 @@ drop-in replacement (adj): Một thành phần được gọi là _drop-in repla
 quantifiable (adj): có thể đo lường 
 write-up (n): bản tường thuật 
 artifact (n): hiện vật, thành phẩm
-
+semi-final (n): vòng bán kết 
