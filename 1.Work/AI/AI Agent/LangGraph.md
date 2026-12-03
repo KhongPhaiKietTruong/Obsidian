@@ -4,7 +4,7 @@ LangGraph là framework thuộc hệ sinh thái của [[LangChain]] dùng để 
 - truy trì trạng thái: khi thực hiện nhiều bước công việc, agent cần có kết quả của những bước trước đó, thông tin đó được lưu trong state 
 - đưa ra quyết định
 - phối hợp các agents với nhau 
-
+LangGraph xây dựng một đồ thị gồm các node và edge biểu diễn cho w
 ## Các Khái Niệm Chính 
 ### State
 State là các thông tin được agent nắm giữ hiện tại (input người dùng, kết quả từ bước trước
