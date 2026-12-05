@@ -3,9 +3,6 @@ nn.TransformerEncoderLayer dùng để khai báo một khối [[nn.TransformerEn
 
 ## Cú Pháp
 ```python 
-import torch
-import torch.nn as nn
-
 layer = nn.TransformerEncoderLayer(
     d_model=128,
     nhead=4,
@@ -17,3 +14,7 @@ layer = nn.TransformerEncoderLayer(
     bias=True
 )
 ```
+với: 
+- d_model: số chiều của mỗi token 
+- nhead: số lượng head
+- dim_feedforward: số chiều của layer trong mạng feedforward 
