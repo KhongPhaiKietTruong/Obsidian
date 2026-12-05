@@ -37,10 +37,11 @@ code ví dụ:
 ```python
 mha = nn.MultiheadAttention(embed_dim=128, num_heads=4, dropout=0.1, batch_first=True)
 
-x = torch.randn(32, 32, 128)
+x = torch.randn(8, 32, 128)
 
+# hoc mqh giua 32 vector 
 output, attn_weights = mha(query=x, key=x, value=x)
 
-print(output.shape) #
+print(output.shape) # tra ve x da duoc enhanced bang attention
 print(attn_weights.shape)
 ```
