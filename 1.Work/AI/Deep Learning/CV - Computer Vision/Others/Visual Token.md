@@ -15,5 +15,6 @@ Dùng một [[Feature e]] để trích xuất đặc trưng từ ảnh, sau đó
 - flatten [[Spatial Size]] của F: (B, C, H, W) -> (B, C, H\*W)
 - ta xem mỗi vị trí có toạ độ (b, :, i, j) $\in$ (B, C, H, W) của F là một VK, do đó ta sắp xếp lại: (B, C, H\*W) -> (B, H\*W, C) (có H\*W số lượng vector VK, mỗi VK có C chiều )
 - linear projection, kiến trúc transformer có thể yêu cầu số chiều mỗi token, ta có thể dùng một lớp [[FCN - Fully Convolutional Network]] để thực hiện điều đó: (B, H\*W, C) -> (B, H\*W, C_new)
+
 ## Ứng Dụng
 - dùng làm input cho các kiến trúc Transformer-based (như [[VLM]], [[ViT]], ...)
