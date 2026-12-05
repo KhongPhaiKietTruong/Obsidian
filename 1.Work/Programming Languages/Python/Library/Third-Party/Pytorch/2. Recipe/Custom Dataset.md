@@ -10,7 +10,9 @@ class BrainMriDataset(Dataset):
     def __init__(self, df, transforms):
         
         self.df = df
-        self.transforms = transforms
+        self.transforms = v2.Compose([
+	        ...
+        ])
         
     def __len__(self):
         return len(self.df)
