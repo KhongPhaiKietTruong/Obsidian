@@ -14,11 +14,13 @@ lưu ý:
 - embed_dim phải chia hết cho num-heads
 - embed_dim, kdim, vdim có thể khác nhau 
 
-khi khai báo kdim, vdim thì bên trong nn.MultiheadAttention sẽ tự động thực hiện linear projection (dùng một lớp [[FC - Fully Connected Layer]]) để đưa về cùng chiều kdim, vdim mà ta đã chỉ định
+> [!NOTE]
+> khi khai báo kdim, vdim thì bên trong nn.MultiheadAttention sẽ tự động thực hiện linear projection (dùng một lớp [[FC - Fully Connected Layer]]) để đưa về cùng chiều kdim, vdim mà ta đã chỉ định
+
 giá trị mặc định thường sử dụng:
 ```python
 mha = nn.MultiheadAttention(embed_dim=128, num_heads=4, dropout=0.1, batch_first=True)
-```
+``` 
 ## Sử Dụng 
 cú pháp:
 ```python
