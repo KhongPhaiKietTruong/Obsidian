@@ -19,7 +19,7 @@ lưu ý:
 
 giá trị mặc định thường sử dụng:
 ```python
-mha = nn.MultiheadAttention(embed_dim=128, num_heads=4, dropout=0.1, batch_first=True)
+mha = nn.MultiheadAttention(embed_dim=256, num_heads=4, dropout=0.1, batch_first=True)
 ``` 
 ## Sử Dụng 
 cú pháp:
