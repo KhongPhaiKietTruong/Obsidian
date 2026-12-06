@@ -22,3 +22,4 @@ seepage (n):
 inquiry (n): 
 latitude (n): vĩ độ 
 longtitude (n): kinh độ 
+back-office (adj): hậu cần 
