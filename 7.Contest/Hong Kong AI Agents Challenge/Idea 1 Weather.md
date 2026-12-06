@@ -1,0 +1,9 @@
+| Nguồn dữ liệu                                                                                                              | Nội dung                                                 |
+| -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| [HKO Open Data](https://www.hko.gov.hk/en/abouthko/opendata_intro.htm?utm_source=chatgpt.com)                              | Dự báo, lượng mưa, cảnh báo thời tiết                    |
+| [Gridded Rainfall Nowcast](https://www.hko.gov.hk/en/abouthko/opendata_intro.htm?utm_source=chatgpt.com)                   | Dự báo phân bố mưa trong 2 giờ tới, cập nhật mỗi 12 phút |
+| [DSD Flooding Blackspots](https://data.gov.hk/en-data/dataset/hk-dsd-dsd_psi_1-flooding-blackspots?utm_source=chatgpt.com) | Các vị trí ngập lụt được theo dõi                        |
+| [CEDD Landslide Incidents](https://www.ginfo.cedd.gov.hk/geoopendata/eng/Incident.aspx?utm_source=chatgpt.com)             | Vị trí và lịch sử sạt lở                                 |
+| [Traffic Speed Map](https://data.gov.hk/en-data/dataset/hk-td-sm_9-speed-map-panels-v2?utm_source=chatgpt.com)             | Tốc độ giao thông, cập nhật mỗi 2 phút                   |
+| [DATA.GOV.HK](https://data.gov.hk/en/?utm_source=chatgpt.com)                                                              | Mạng lưới đường bộ và dữ liệu địa lý                     |
+| [OpenStreetMap](https://www.openstreetmap.org/?utm_source=chatgpt.com)                                                     | Bản đồ và cấu trúc mạng lưới đường                       |
