@@ -46,5 +46,4 @@ CV
 	- [ ] Cross-modal Alignment.
 	- [ ] Multimodal Fusion.
 - [ ] ADK 
-
 - [ ] 
