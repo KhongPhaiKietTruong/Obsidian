@@ -20,3 +20,5 @@ expeditor (n):
 cascading (adj): 
 seepage (n): 
 inquiry (n): 
+latitude (n): vĩ độ 
+longtitude (n): kinh độ 
