@@ -1,3 +1,6 @@
+
+inquiry
+
 | Nguồn dữ liệu                                                                                                              | Nội dung                                                 |
 | -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
 | [HKO Open Data](https://www.hko.gov.hk/en/abouthko/opendata_intro.htm?utm_source=chatgpt.com)                              | Dự báo, lượng mưa, cảnh báo thời tiết                    |
