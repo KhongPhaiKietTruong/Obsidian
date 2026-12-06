@@ -1,4 +1,5 @@
 ## Đặt Vấn Đề 
+
 ### Bottleneck
 - Cơ quan phản hồi chậm hoặc từ chối tiếp nhận mà không giải thích đầy đủ.
 - Tranh chấp về phạm vi trách nhiệm.
