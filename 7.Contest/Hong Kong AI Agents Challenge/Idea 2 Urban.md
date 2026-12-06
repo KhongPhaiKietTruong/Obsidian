@@ -7,4 +7,10 @@
 - Cơ chế escalation chưa đủ hiệu quả.
 
 case study: https://www.ombudsman.hk/inter-departmental-collaboration-case-combining-efforts-to-identify-seepage-source-and-fix-the-problem/?lang=en
+
+## AI Agent
+- quản lí thông tin phản ảnh 
+- phân quyền trách nhiệm 
+- lập kế hoạch phối hợp 
+- 
 ![[Pasted image 20261206125832.png]]
