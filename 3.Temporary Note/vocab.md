@@ -17,3 +17,4 @@ rehabilitation (n):
 follow up (v): tiếp tục theo dõi, liên hệ lại 
 federate (v): liên kết 
 expeditor (n): 
+cascading 
