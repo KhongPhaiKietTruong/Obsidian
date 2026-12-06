@@ -7,7 +7,11 @@ Planning
 Hong Kong là khu vực chịu nhiều thiên tai, mặc dù đã có hệ thống dự đoán thời tiết 
 ![[Pasted image 20261206113128.png|446]]
 ## What we do 
+- dự đoán mưa lớn / bão 
 - thông báo về các đường / khu vực bị ngập 
+- đề xuất các phương án ứng phó, phân bổ nguồn lực 
+- đề xuất các tuyến đường khả thi 
+- 
 
 ## Dataset 
 
