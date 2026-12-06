@@ -17,3 +17,5 @@ Hong Kong là khu vực chịu nhiều thiên tai, mặc dù đã có hệ thố
 | [DATA.GOV.HK](https://data.gov.hk/en/?utm_source=chatgpt.com)                                                              | Mạng lưới đường bộ và dữ liệu địa lý                     |
 | [OpenStreetMap](https://www.openstreetmap.org/?utm_source=chatgpt.com)                                                     | Bản đồ và cấu trúc mạng lưới đường                       |
 https://data.gov.hk/en-data/dataset/hk-td-tis_2-traffic-snapshot-images : ảnh camera CTV của 1000 địa điểm ở Hong Kong, dùng để xác định địa điểm ngập lụt 
+
+https://www.td.gov.hk/en/special_news/trafficnews.xml: thông tin sự cố giao thông
