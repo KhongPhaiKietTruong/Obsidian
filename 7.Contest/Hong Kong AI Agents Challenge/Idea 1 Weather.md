@@ -2,7 +2,47 @@
 # Autonomous Urban Disaster Intelligence & Response 
 ## Đặt Vấn Đề 
 Hong Kong là khu vực chịu nhiều thiên tai, mặc dù đã có hệ thống dự đoán thời tiết nhưng việc ứng phó, xác định các địa điểm ngập để triển khai giải pháp vẫn còn đang thực hiện thủ công 
-![[Pasted image 20261206113128.png|446]]
+```mermaid
+graph TD
+    A[External Data Sources] --> B[Data Ingestion Layer]
+
+    B --> W[Weather Intelligence Agent]
+    B --> D[Disaster Detection Agent]
+
+    W --> E[Evidence Fusion Agent]
+    D --> E
+
+    E <--> M[(Shared Urban World Model)]
+
+    M <--> S[Supervisor Agent]
+
+    S <--> I[Impact Analysis Agent]
+    S <--> P[Response Planning Agent]
+    S <--> R[Resource Allocation Agent]
+    S <--> C[Communication Agent]
+
+    I <--> M
+    P <--> M
+    R <--> M
+
+    K[(Official Guidelines and SOP)] --> P
+
+    P --> V[Safety Validation]
+    R --> V
+    V --> H[Human Approval]
+
+    H --> C
+    H --> T[Response Tasks]
+
+    C --> U[Citizens and Authorities]
+    T --> F[Execution Feedback]
+    F --> M
+
+    S --> W
+    S --> D
+```
+
+![[Pasted image 20261206161733.png]]
 ## What we do 
 - dự đoán mưa lớn / bão 
 - thông báo về các đường / khu vực bị ngập 
