@@ -12,5 +12,5 @@ case study: https://www.ombudsman.hk/inter-departmental-collaboration-case-combi
 - quản lí thông tin phản ảnh 
 - phân quyền trách nhiệm 
 - lập kế hoạch phối hợp 
-- 
+
 ![[Pasted image 20261206125832.png]]
