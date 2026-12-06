@@ -3,6 +3,8 @@
 ## Đặt Vấn Đề 
 Hong Kong là khu vực chịu nhiều thiên tai, mặc dù đã có hệ thống dự đoán thời tiết 
 ![[Pasted image 20261206113128.png|446]]
+## What we do 
+
 ## Dataset 
 
 | Nguồn dữ liệu                                                                                                              | Nội dung                                                 |
@@ -14,3 +16,4 @@ Hong Kong là khu vực chịu nhiều thiên tai, mặc dù đã có hệ thố
 | [Traffic Speed Map](https://data.gov.hk/en-data/dataset/hk-td-sm_9-speed-map-panels-v2?utm_source=chatgpt.com)             | Tốc độ giao thông, cập nhật mỗi 2 phút                   |
 | [DATA.GOV.HK](https://data.gov.hk/en/?utm_source=chatgpt.com)                                                              | Mạng lưới đường bộ và dữ liệu địa lý                     |
 | [OpenStreetMap](https://www.openstreetmap.org/?utm_source=chatgpt.com)                                                     | Bản đồ và cấu trúc mạng lưới đường                       |
+https://data.gov.hk/en-data/dataset/hk-td-tis_2-traffic-snapshot-images : ảnh camera CTV của 1000 địa điểm ở Hong Kong 
