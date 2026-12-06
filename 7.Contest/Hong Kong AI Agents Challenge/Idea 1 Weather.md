@@ -1,10 +1,7 @@
 
-idea này hongkong đã triển khai từ 2026 rồi 
 # Autonomous Urban Disaster Intelligence & Response 
-Planning
-
 ## Đặt Vấn Đề 
-Hong Kong là khu vực chịu nhiều thiên tai, mặc dù đã có hệ thống dự đoán thời tiết 
+Hong Kong là khu vực chịu nhiều thiên tai, mặc dù đã có hệ thống dự đoán thời tiết nhưng việc ứng phó, xác định các địa điểm ngập để triển khai giải pháp vẫn còn đang thực hiện thủ công 
 ![[Pasted image 20261206113128.png|446]]
 ## What we do 
 - dự đoán mưa lớn / bão 
