@@ -19,3 +19,4 @@ federate (v): liên kết
 expeditor (n): 
 cascading (adj): 
 seepage (n): 
+inquiry (n): 
