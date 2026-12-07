@@ -8,7 +8,7 @@ Underfitting là hiện tượng đồ thị mà model vẽ ra không khớp v�
 
 hiện tượng này được gọi là high bias vì model mang **định kiến** rằng đường thẳng này là đủ để khớp các điểm mà không chịu uốn cong
 
-xem thêm [[Mối quan hệ giữa Trainning Error và Validation Error trong Degree Of Polynominal]])
+xem thêm [[Mối quan hệ giữa Trainning Error và Validation Error trong Degree Of Polynominal]]
 ## Nguyên Nhân 
 - Model quá đơn giản 
 - [[Regularization]] quá mạnh 
