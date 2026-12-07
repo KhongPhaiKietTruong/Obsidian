@@ -17,4 +17,6 @@ còn nếu $\lambda$ quá nhỏ sẽ khiến cho mô hình bị [[Overfitting - 
 ## Sử Dụng Cụ Thể
 - [[Weight Decay]]
 - [[Vanilla Dropout Layer]]
+- [[Data Augmentation]] 
+- [[Label Smoothing]] 
 - 
