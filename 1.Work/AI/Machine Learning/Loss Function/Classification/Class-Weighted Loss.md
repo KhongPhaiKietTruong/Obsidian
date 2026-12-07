@@ -11,3 +11,15 @@ trong đó:
 
 > [!NOTE] 
 > Lớp càng có ít mẫu thì sẽ có trọng số càng cao 
+
+## Code
+```python
+import torch
+import torch.nn as nn
+
+weights = torch.tensor([1.2, 1.0, 0.8, 1.0])
+
+criterion = nn.CrossEntropyLoss(
+    weight=weights.to(device)
+)
+```
