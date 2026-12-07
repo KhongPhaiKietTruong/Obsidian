@@ -12,8 +12,8 @@ Với mỗi mẫu không nhãn $u_b$:
 1. **Tạo 2 phiên bản:**
    - **Weak augmentation:** Crop, flip cơ bản.
    - **Strong augmentation:** Biến đổi mạnh bằng RandAugment
-1. **Tạo Pseudo-label:** Đưa biến thể nhẹ qua mô hình để lấy phân phối xác suất, nếu dự đoán có confidence vượt ngưỡng đặt ra thì lấy dự đoán đó làm pseudo-label 
-2. **Tính Unsupervised Loss:** ép dự đoán trên bản biến thể mạnh $\mathcal{A}(u_b)$ phải khớp với pseudo-label:
+2. **Tạo Pseudo-label:** Đưa biến thể nhẹ qua mô hình để lấy phân phối xác suất, nếu dự đoán có confidence vượt ngưỡng đặt ra thì lấy dự đoán đó làm pseudo-label 
+3. **Tính Unsupervised Loss:** ép dự đoán trên bản biến thể mạnh $\mathcal{A}(u_b)$ phải khớp với pseudo-label:
 ## 3. Tổng Hàm Mất Mát
 $$
 \mathcal{L} = \mathcal{L}_s + \lambda_u \mathcal{L}_u
