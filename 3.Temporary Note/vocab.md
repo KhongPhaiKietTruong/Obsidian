@@ -23,3 +23,4 @@ inquiry (n):
 latitude (n): vĩ độ 
 longtitude (n): kinh độ 
 back-office (adj): hậu cần 
+offload (v): dỡ hàng, chuyển giao trách nhiệm, 
