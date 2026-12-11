@@ -46,4 +46,4 @@ CV
 	- [ ] Cross-modal Alignment.
 	- [ ] Multimodal Fusion.
 - [ ] ADK 
-- [ ] 
+- [ ] cách sử dụng codex 
