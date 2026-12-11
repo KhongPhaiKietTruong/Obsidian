@@ -1,0 +1,23 @@
+
+MÔ TẢ ĐỀ TÀI
+B1. Tổng quan tình hình nghiên cứu trong, ngoài nước
+(Trên cơ sở đánh giá tình hình nghiên cứu trong và ngoài nước, phân tích những công trình nghiên cứu, những kết quả mới nhất có liên quan đến đề tài, đánh giá những khác biệt về trình độ KH&CN trong nước và thế giới, những vấn đề đã được giải quyết, cần nêu rõ những vấn đề còn tồn tại)
+B2. Ý tưởng khoa học, tính cấp thiết và tính mới
+(Chỉ ra những hạn chế cụ thể trình độ KH&CN trong nước và thế giới, từ đó nêu được hướng giải quyết mới - luận giải mục tiêu đặt ra của đề tài và tính cấp thiết, lợi ích của kết quả nghiên cứu đối với ngành, đối với tổ chức chủ trì, đối với xã hội)
+B3. Kết quả nghiên cứu sơ khởi (nếu có) 
+(Trước khi đệ trình đề cương này, nhóm nghiên cứu có thể đã thực hiện những nghiên cứu sơ khởi, nếu có thì trình bày kết quả và kỹ thuật sử dụng)
+B4. Tài liệu tham khảo
+(Tên công trình, tác giả, nơi và năm công bố, chỉ nêu những danh mục đã được trích dẫn trong thuyết minh này)
+B5. Kế hoạch và phương pháp nghiên cứu
+B5.1 Mục tiêu
+(Nói rõ mục tiêu khoa học/công nghệ mà đề tài hướng tới và mức độ giải quyết - Bám sát và cụ thể hóa định hướng mục tiêu theo đặt hàng - nếu có)
+B5.2 Nội dung(Liệt kê và mô tả chi tiết nội dung nghiên cứu)
+Nội dung 1: Tên nội dung, ví dụ chuẩn bị dataset
+Mục tiêu nội dung (Bám sát và định hướng theo mục tiêu chung)
+Phương pháp (Mô tả chi tiết:phương pháp, quy trình chọn mẫu và cách thức thu thập số liệu có thể có; iii) lý giải việc lựa chọn của tác giả)
+Nội dung 2: Tên nội dung, ví dụ tạo website
+Mục tiêu nội dung (Bám sát và định hướng theo mục tiêu chung)
+Phương pháp (Mô tả chi tiết:phương pháp, quy trình chọn mẫu và cách thức thu thập số liệu có thể có; iii) lý giải việc lựa chọn của tác giả)
+B6. Sản phẩm của đề tài
+VUI LÒNG VIẾT SẢN PHẨM ĐÃ ĐĂNG KÝ, SAU ĐÓ XÓA CÁC DÒNG MÀU ĐỎ VÀ BỎ MÀU VÀNG KHỎI DÒNG CHỮ
+Ví dụ: 01 model AI hoàn chỉnh, 1 website, 1 mobile app)
